@@ -1,0 +1,6 @@
+{
+  "name": "Soma LMS",
+  "description": "A comprehensive Library Management System (Soma LMS) featuring dynamic role-based features for Members, Library Managers, Librarians, Finance Officers, and Super Admins, alongside flexible pricing engines, M-Pesa payments, live countdown timers, and penalty clearing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
